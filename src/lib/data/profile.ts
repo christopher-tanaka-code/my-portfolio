@@ -1,7 +1,7 @@
 export const profile = {
-  name: 'Chris Tanaka',
+  name: 'Christopher Tanaka',
   title: 'Senior Software Engineer',
-  email: 'christ5653249@gmail.com',
+  email: 'christophertanaka42@gmail.com',
   phone: '(425) 565-3249',
   phoneTel: '+14255653249',
   website: 'https://www.christtanaka.life/',
