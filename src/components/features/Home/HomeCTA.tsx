@@ -8,7 +8,7 @@ const HomeCTA = () => {
           Let&apos;s build something great
         </h2>
         <p className="text-[var(--muted)] mt-2 text-sm md:text-base">
-          Open to Senior/Staff Frontend or Full-Stack roles focused on real-time, AI, or complex UI.
+          Open to new opportunities and interesting technical challenges.
         </p>
         <div className="mt-6 flex flex-col sm:flex-row gap-4 justify-center items-center">
           <Link

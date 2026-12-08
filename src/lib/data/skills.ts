@@ -132,8 +132,8 @@ export const skillCategories: readonly SkillCategory[] = [
 ];
 
 export const proficiencyLevels = [
-  { name: 'Frontend', level: 95, color: 'from-blue-500 to-cyan-500' },
-  { name: 'Backend', level: 85, color: 'from-purple-500 to-pink-500' },
-  { name: 'AI/ML', level: 80, color: 'from-green-500 to-emerald-500' },
-  { name: 'DevOps', level: 75, color: 'from-orange-500 to-red-500' },
+  { name: 'Frontend', level: 90, color: 'from-blue-500 to-cyan-500' },
+  { name: 'Backend', level: 90, color: 'from-purple-500 to-pink-500' },
+  { name: 'Architecture', level: 85, color: 'from-green-500 to-emerald-500' },
+  { name: 'Cloud & AI', level: 80, color: 'from-orange-500 to-red-500' },
 ] as const;

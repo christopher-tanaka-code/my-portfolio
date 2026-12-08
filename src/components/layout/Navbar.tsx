@@ -55,9 +55,7 @@ const Navbar = () => {
                 </div>
                 <div className="hidden sm:block">
                   <span className="text-xl font-bold gradient-text">{profile.name}</span>
-                  <div className="text-xs text-[var(--muted)] font-medium">
-                    Senior Software Engineer
-                  </div>
+                  <div className="text-xs text-[var(--muted)] font-medium">{profile.title}</div>
                 </div>
               </Link>
 

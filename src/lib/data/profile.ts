@@ -1,6 +1,7 @@
 export const profile = {
   name: 'Christopher Tanaka',
-  title: 'Senior Software Engineer',
+  title: 'Member of Technical Staff',
+  tagline: 'Designing and building software, from idea to production',
   email: 'christophertanaka42@gmail.com',
   phone: '(425) 565-3249',
   phoneTel: '+14255653249',
@@ -8,7 +9,7 @@ export const profile = {
   websiteDisplay: 'christtanaka.life',
   location: 'Miami, FL',
   summary:
-    'Senior Software Engineer with 12+ years of experience building scalable, user-centered web applications and full-stack platforms across AI, SaaS, property technology, healthcare, and advertising. Deep expertise in React, Next.js, TypeScript, Node.js, Python, and Java, with a track record of owning end-to-end delivery for real-time, data-intensive, and AI-powered systems. Technical leader who partners effectively with product, design, data, and infrastructure teams to improve performance, reliability, security, and developer velocity.',
+    'Technical expert with 12+ years of experience designing, building, and shipping software across AI, SaaS, property technology, healthcare, and advertising. Works across the stack, from user interfaces and backend services to data, cloud, and AI systems, and is comfortable moving from requirements and system design through delivery and operations. Partners closely with product, design, data, and infrastructure teams to build reliable, secure, and scalable solutions.',
   metaDescription:
-    'Senior Software Engineer with 12+ years building scalable, user-centered web apps and AI-powered systems in React, Next.js, and TypeScript.',
+    'Member of Technical Staff with 12+ years of experience designing and building scalable software, platforms, and AI-powered systems across the full stack.',
 } as const;

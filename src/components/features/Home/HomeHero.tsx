@@ -48,15 +48,13 @@ const HomeHero = () => {
         {/* Headline & Summary */}
         <div className="mt-10 md:mt-12 max-w-4xl mx-auto">
           <h1 id="home-hero-title" className="text-3xl md:text-5xl font-bold tracking-tight">
-            Building low-latency, AI-powered products
+            Designing and building software, from idea to production
           </h1>
           <p className="mt-4 md:mt-6 text-base md:text-xl text-[var(--muted)] leading-relaxed animate-fade-in-scale">
-            Senior Software Engineer with{' '}
-            <span className="gradient-text font-semibold">12+ years </span>
-            building scalable, user-centered web applications and full-stack platforms across AI,
-            SaaS, property technology, healthcare, and advertising. Deep expertise in React,
-            Next.js, TypeScript, Node.js, Python, and Java, owning end-to-end delivery for
-            real-time, data-intensive, and AI-powered systems.
+            Technical expert with <span className="gradient-text font-semibold">12+ years </span>
+            of experience across the full stack, from user interfaces and backend services to data,
+            cloud, and AI. I design, build, and ship reliable, scalable products for AI, SaaS,
+            property technology, healthcare, and advertising.
           </p>
           <div className="mt-4 flex justify-center">
             <span

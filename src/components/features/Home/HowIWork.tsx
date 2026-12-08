@@ -16,8 +16,8 @@ const HowIWork = () => {
           <div className="glass-card p-6 rounded-2xl border border-[var(--border)]">
             <h3 className="font-semibold mb-2 text-[var(--foreground)]">Performance mindset</h3>
             <p className="text-sm text-[var(--muted)]">
-              Profile, measure, and optimize—real-time, low-latency UI and scalable systems are my
-              default.
+              Measure, optimize, and design for scale, so software stays fast and reliable as it
+              grows.
             </p>
           </div>
           <div className="glass-card p-6 rounded-2xl border border-[var(--border)]">

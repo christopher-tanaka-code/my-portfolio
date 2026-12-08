@@ -11,7 +11,7 @@ export const contentType = 'image/png';
 
 export default function TwitterImage() {
   const title = profile.name;
-  const subtitle = 'Senior Software Engineer • React/Next.js • AI/LLM';
+  const subtitle = profile.tagline;
 
   return new ImageResponse(
     (
