@@ -4,7 +4,6 @@ import { MdCalendarToday, MdLocationOn } from 'react-icons/md';
 
 export interface ExperienceItem {
   company: string;
-  title: string;
   description: string;
   period: string;
   location: string;
@@ -30,7 +29,7 @@ const ExperienceList = ({ exps }: ExperienceListProps) => {
 
         <div className="space-y-12">
           {exps.map((exp) => (
-            <div key={`${exp.company}-${exp.title}`} className="group">
+            <div key={`${exp.company}-${exp.period}`} className="group">
               <div className="glass-card p-8 rounded-3xl border border-[var(--border)] shadow-2xl hover:border-[var(--border-strong)] transition-all duration-500 hover:scale-[1.02]">
                 <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
                   {/* Company Info */}
@@ -44,7 +43,6 @@ const ExperienceList = ({ exps }: ExperienceListProps) => {
                     <h3 className="text-2xl font-bold text-[var(--foreground)] mb-2">
                       {exp.company}
                     </h3>
-                    <h4 className="text-xl font-semibold gradient-text mb-2">{exp.title}</h4>
                     <p className="text-[var(--muted)] mb-4">{exp.description}</p>
 
                     <div className="space-y-3">

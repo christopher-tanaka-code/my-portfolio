@@ -2,7 +2,6 @@ import type { BrandName, IconName } from '@/lib/icons';
 
 type ExperienceItem = {
   company: string;
-  title: string;
   period: string;
   location: string;
   description: string;
@@ -27,7 +26,6 @@ type EducationItem = {
 export const experienceData: readonly ExperienceItem[] = [
   {
     company: 'ProductNow',
-    title: 'Senior Software Engineer',
     period: 'Oct 2025 - Present',
     location: '',
     description:
@@ -48,7 +46,6 @@ export const experienceData: readonly ExperienceItem[] = [
   },
   {
     company: 'FoxyAI',
-    title: 'Senior Software Engineer',
     period: 'Dec 2023 - Sep 2025',
     location: '',
     description:
@@ -68,7 +65,6 @@ export const experienceData: readonly ExperienceItem[] = [
   },
   {
     company: 'Figma',
-    title: 'Senior Full-Stack Engineer',
     period: 'May 2019 - Dec 2023',
     location: '',
     description:
@@ -87,7 +83,6 @@ export const experienceData: readonly ExperienceItem[] = [
   },
   {
     company: 'ElectrifAi',
-    title: 'Software Engineer',
     period: 'Dec 2016 - Apr 2019',
     location: '',
     description:
@@ -106,7 +101,6 @@ export const experienceData: readonly ExperienceItem[] = [
   },
   {
     company: 'Google',
-    title: 'Software Developer',
     period: 'Dec 2013 - Nov 2016',
     location: '',
     description:

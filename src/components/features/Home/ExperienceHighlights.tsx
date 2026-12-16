@@ -9,7 +9,7 @@ const ExperienceHighlights = () => {
           <article className="glass-card p-6 rounded-2xl border border-[var(--border)]">
             <header className="mb-4">
               <div className="flex items-center gap-2 mb-1">
-                <h3 className="text-lg font-semibold">Senior Software Engineer @ ProductNow</h3>
+                <h3 className="text-lg font-semibold">ProductNow</h3>
                 <span className="text-xs px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 font-medium">
                   Current
                 </span>
@@ -33,7 +33,7 @@ const ExperienceHighlights = () => {
           </article>
           <article className="glass-card p-6 rounded-2xl border border-[var(--border)]">
             <header className="mb-4">
-              <h3 className="text-lg font-semibold">Senior Software Engineer @ FoxyAI</h3>
+              <h3 className="text-lg font-semibold">FoxyAI</h3>
               <p className="text-[var(--muted)] text-sm">Dec 2023 – Sep 2025</p>
             </header>
             <ul className="text-[var(--muted)] text-sm space-y-2 list-disc list-inside">
