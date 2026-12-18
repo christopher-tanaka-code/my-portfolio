@@ -4,6 +4,8 @@ import type { Metadata, Viewport } from 'next';
 
 import { Geist, Geist_Mono } from 'next/font/google';
 
+import { Analytics } from '@vercel/analytics/next';
+
 import BackgroundSkillField from '@/components/common/BackgroundSkillField';
 import Navbar from '@/components/layout/Navbar';
 import { profile } from '@/lib/data/profile';
@@ -74,6 +76,7 @@ const RootLayout = ({ children }: Readonly<{ children: ReactNode }>) => {
         <BackgroundSkillField />
         <Navbar />
         <main>{children}</main>
+        <Analytics />
       </body>
     </html>
   );
